@@ -12,9 +12,125 @@
                 <li>Torso</li>
             </groups>
             <parts>
+				<!-- needed for general compatibility -->
+				<li>
+				  <def>Elytra</def>
+				  <coverage>0.01</coverage>
+				  <customLabel>wings of several bees</customLabel>
+				</li>
+				<li>
+				  <def>Elytra</def>
+				  <coverage>0.01</coverage>
+				  <customLabel>wings of several bees</customLabel>
+				</li>
+				<li>
+				  <def>Stomach</def>
+				  <customLabel>stomachs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <depth>Inside</depth>
+				</li>
+				<li>
+				  <def>InsectHeart</def>
+				  <customLabel>hearts of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <depth>Inside</depth>
+				</li>
+				<li>
+				  <def>Pronotum</def>
+				  <coverage>0.01</coverage>
+				  <height>Top</height>
+				  <parts>
+					<li>
+					  <def>InsectHead</def>
+					  <coverage>0.01</coverage>
+					  <customLabel>heads of several bees</customLabel>
+					  <groups>
+						<li>HeadAttackTool</li>
+					  </groups>
+					  <parts>
+						<li>
+						  <def>Brain</def>
+						  <customLabel>brains of several bees</customLabel>
+						  <coverage>0.01</coverage>
+						  <depth>Inside</depth>
+						</li>
+						<li>
+						  <def>Eye</def>
+						  <customLabel>eyes of several bees</customLabel>
+						  <coverage>0.01</coverage>
+						</li>
+						<li>
+						  <def>Eye</def>
+						  <customLabel>eyes of several bees</customLabel>
+						  <coverage>0.01</coverage>
+						</li>
+						<li>
+						  <def>Antenna</def>
+						  <coverage>0.01</coverage>
+						  <customLabel>antennas of several bees</customLabel>
+						</li>
+						<li>
+						  <def>Antenna</def>
+						  <coverage>0.01</coverage>
+						  <customLabel>antennas of several bees</customLabel>
+						</li>
+						<li>
+						  <def>InsectNostril</def>
+						  <customLabel>nostrils of several bees</customLabel>
+						  <coverage>0.01</coverage>
+						</li>
+						<li>
+						  <def>InsectMouth</def>
+						  <customLabel>mouths of several bees</customLabel>
+						  <coverage>0.01</coverage>
+						  <groups>
+							<li>Mouth</li>
+						  </groups>
+						</li>
+					  </parts>
+					</li>
+				  </parts>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<li>
+				  <def>InsectLeg</def>
+				  <customLabel>legs of several bees</customLabel>
+				  <coverage>0.01</coverage>
+				  <height>Bottom</height>
+				</li>
+				<!-- needed for general compatibility -->
                 <li>
                     <def>BMT_BeeSwarmOuter</def>
-                    <coverage>0.999</coverage>
+                    <coverage>0.78</coverage>
                     <depth>Outside</depth>
                     <groups>
                         <li>Torso</li>
